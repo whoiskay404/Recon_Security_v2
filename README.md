@@ -12,7 +12,7 @@
 One command. 21 automated stages. Prioritised, report-ready results.
 
 <p>
-  <a href="https://github.com/whoiskay404/Recon_Security/stargazers"><img src="https://img.shields.io/github/stars/whoiskay404/Recon_Security?style=for-the-badge&logo=github&label=STARS&color=111827" alt="GitHub stars"></a>
+  <a href="https://github.com/whoiskay404/Recon_Security/stargazers">
   <a href="https://github.com/whoiskay404/Recon_Security/network/members"><img src="https://img.shields.io/github/forks/whoiskay404/Recon_Security?style=for-the-badge&logo=github&label=FORKS&color=111827" alt="GitHub forks"></a>
   <a href="https://github.com/whoiskay404/Recon_Security/issues"><img src="https://img.shields.io/github/issues/whoiskay404/Recon_Security?style=for-the-badge&label=ISSUES&color=111827" alt="Open issues"></a>
   <a href="https://github.com/whoiskay404/Recon_Security/blob/main/LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-00A884?style=for-the-badge" alt="MIT license"></a>
