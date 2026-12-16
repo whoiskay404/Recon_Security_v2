@@ -462,6 +462,6 @@ Cybersecurity Practitioner · Penetration Tester · Bug Bounty Hunter
 
 *Reconnaissance is the foundation of offensive security.*
 
-<sub>Built with Python. Focused on security engineering.</sub>
+<sub>Built with Python. Focused on security engineering </sub>
 
 </div>
